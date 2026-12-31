@@ -10,7 +10,7 @@ Armbian with an XFCE desktop on the H96 Pro+ TV box. It boots by itself from a U
 | HDMI desktop at 1920x1080 | ✅ after the fix below |
 | Wi-Fi (Qualcomm QCA9377) | ✅ after the fix below |
 | USB, keyboard, mouse, SSH | ✅ |
-| HDMI audio | ❌ not yet |
+| HDMI audio | ⚠️ Should be working |
 | Bluetooth, Ethernet | ❔ not tested |
 
 Tested on: H96 Pro+ labelled 3 GB RAM / 16 GB, Android 7, Armbian 26.11 (Trixie), kernel 7.3.11.
